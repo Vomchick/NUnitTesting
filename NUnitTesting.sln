@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calculator", "Calculator\Calculator.csproj", "{054F7CB1-05A9-D89F-46D4-3FD428208C29}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NUnitTesting", "NUnitTesting\NUnitTesting.csproj", "{E034C1A6-E054-B491-0DBE-72FAE185983D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shapes", "Shapes\Shapes.csproj", "{8777B096-1CF6-CCB0-7C67-961F790D4FEE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{054F7CB1-05A9-D89F-46D4-3FD428208C29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{054F7CB1-05A9-D89F-46D4-3FD428208C29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{054F7CB1-05A9-D89F-46D4-3FD428208C29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{054F7CB1-05A9-D89F-46D4-3FD428208C29}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E034C1A6-E054-B491-0DBE-72FAE185983D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E034C1A6-E054-B491-0DBE-72FAE185983D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E034C1A6-E054-B491-0DBE-72FAE185983D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E034C1A6-E054-B491-0DBE-72FAE185983D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8777B096-1CF6-CCB0-7C67-961F790D4FEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8777B096-1CF6-CCB0-7C67-961F790D4FEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8777B096-1CF6-CCB0-7C67-961F790D4FEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8777B096-1CF6-CCB0-7C67-961F790D4FEE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {15A7635A-D221-4304-A650-BE78B743A1B4}
+	EndGlobalSection
+EndGlobal
